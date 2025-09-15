@@ -1,0 +1,5 @@
+[x] Python version verified
+[x] Virtual environment (venv) activated
+[x] Django version verified
+[x] runserver working correctly
+[x] Git remote repository set
